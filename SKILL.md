@@ -1,6 +1,7 @@
 ---
 name: nynj-dual-tax
 description: End-to-end dual state tax preparation for NJ Residents working in NYC.
+dependencies: python>=3.8, pdfplumber>=0.10.3, pypdf>=3.17.0
 ---
 
 # NY/NJ Dual-State Tax Filing Protocol
